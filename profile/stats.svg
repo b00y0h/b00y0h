@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Bob Smith's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 24, Total Commits  (last year) : 5724, Total PRs: 826, Total Issues: 190, Contributed to (last year): 33</desc>
+        <desc id="descId">Total Stars Earned: 24, Total Commits  (last year) : 5730, Total PRs: 826, Total Issues: 190, Contributed to (last year): 33</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 70.38961144957972;
+        stroke-dashoffset: 70.3896113610406;
       }
     }
   
